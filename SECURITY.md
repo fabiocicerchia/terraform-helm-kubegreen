@@ -7,7 +7,7 @@
 | latest   | ✅        |
 | < latest | ❌        |
 
-Only the latest release of `fabiocicerchia-terraform-helm-kubegreen` receives security fixes.
+Only the latest release of `terraform-helm-kubegreen` receives security fixes.
 
 ## Reporting a vulnerability
 
